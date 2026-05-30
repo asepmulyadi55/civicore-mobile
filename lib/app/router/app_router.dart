@@ -2,7 +2,17 @@ import 'package:flutter/material.dart';
 import '../../screens/splash/splash_screen.dart';
 import '../../screens/auth/login_screen.dart';
 import '../../screens/dashboard/dashboard_screen.dart';
-import '../../screens/placeholder_screen.dart';
+import '../../screens/residents/residents_screen.dart';
+import '../../screens/blocks/blocks_screen.dart';
+import '../../screens/posyandu/posyandu_screen.dart';
+import '../../screens/organization/organization_screen.dart';
+import '../../screens/finance/finance_screen.dart';
+import '../../screens/payments/payments_screen.dart';
+import '../../screens/reports/reports_screen.dart';
+import '../../screens/users/users_screen.dart';
+import '../../screens/roles/roles_screen.dart';
+import '../../screens/media/media_screen.dart';
+import '../../screens/settings/settings_screen.dart';
 
 class AppRouter {
   AppRouter._();
@@ -28,16 +38,16 @@ class AppRouter {
     splash:       (_) => const SplashScreen(),
     login:        (_) => const LoginScreen(),
     dashboard:    (_) => const DashboardScreen(),
-    residents:    (_) => const PlaceholderScreen(title: 'Residents'),
-    blocks:       (_) => const PlaceholderScreen(title: 'Blocks'),
-    posyandu:     (_) => const PlaceholderScreen(title: 'Posyandu'),
-    organization: (_) => const PlaceholderScreen(title: 'Organization'),
-    finance:      (_) => const PlaceholderScreen(title: 'Finance'),
-    payments:     (_) => const PlaceholderScreen(title: 'Payments'),
-    reports:      (_) => const PlaceholderScreen(title: 'Reports'),
-    users:        (_) => const PlaceholderScreen(title: 'User Management'),
-    roles:        (_) => const PlaceholderScreen(title: 'Roles & Permissions'),
-    media:        (_) => const PlaceholderScreen(title: 'Media Manager'),
-    settings:     (_) => const PlaceholderScreen(title: 'Settings'),
+    residents:    (_) => const ResidentsScreen(),
+    blocks:       (_) => const BlocksScreen(),
+    posyandu:     (_) => const PosyanduScreen(),
+    organization: (_) => const OrganizationScreen(),
+    finance:      (_) => const FinanceScreen(),
+    payments:     (_) => const PaymentsScreen(),
+    reports:      (_) => const ReportsScreen(),
+    users:        (_) => const UsersScreen(),
+    roles:        (_) => const RolesScreen(),
+    media:        (_) => const MediaScreen(),
+    settings:     (_) => const SettingsScreen(),
   };
 }
